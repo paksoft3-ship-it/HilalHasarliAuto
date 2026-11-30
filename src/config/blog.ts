@@ -62,6 +62,218 @@ export const blogMetaKeywords =
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "sel-hasarli-arac-alimi",
+    "title": "Sel Hasarlı Araç Alımı Rehberi: Değerleme, Belgeler ve Satış",
+    "seoTitle": "Sel Hasarlı Araç Alımı Rehberi: Değerleme, Belgeler ve Satış",
+    "excerpt": "Sel hasarlı araç alımı için su teması, mevcut rapor ve kayıt bilgisini paylaşın. Ücretsiz ekspertiz, belge kontrolü, noter ve teslim hazırlığını planlayın.",
+    "metaDescription": "Sel hasarlı araç alımı için su teması, mevcut rapor ve kayıt bilgisini paylaşın. Ücretsiz ekspertiz, belge kontrolü, noter ve teslim hazırlığını planlayın.",
+    "metaKeywords": "sel hasarlı araç alımı, sel hasarlı araç, su hasarlı araç alımı, hasarlı araç alımı, araç değerleme",
+    "category": "Hasarlı Araç",
+    "date": "2026-11-23",
+    "readingMinutes": 6,
+    "image": "/images/blog/sel-hasarli-arac-alimi-kapak.webp",
+    "imageAlt": "Sel sonrası incelenen hasarlı crossover araç",
+    "body": [
+      {
+        "type": "p",
+        "text": "Sel hasarlı araç alımı için görüşmeye başlarken suyla temasın ardından neler yaşandığını ve aracın mevcut hâlini birlikte anlatın. Biz fotoğrafları, elinizdeki raporları ve kayıt bilgisini değerlendirerek ön görüşme yapıyoruz. Ücretsiz ekspertizde aracı bulunduğu yerde inceliyor, son teklifin kapsamını netleştiriyoruz."
+      },
+      {
+        "type": "p",
+        "text": "Araç temizlenmiş, başka bir yere taşınmış veya servis incelemesine alınmış olabilir. İlk olayla bugünkü durum farklıysa bunları ayrı belirtin. Yalnızca dışarıdan çekilmiş bir fotoğraf üzerinden bütün hasarın anlaşıldığını varsaymayın. Bildiğiniz ve henüz teyit edilmemiş bilgileri ayrı kaydedelim."
+      },
+      {
+        "type": "h2",
+        "text": "Sel hasarlı araç alımı için hangi araçlar değerlendirilir?"
+      },
+      {
+        "type": "p",
+        "text": "Sel veya su baskını sırasında suya maruz kalmış araçlar için mevcut durumlarıyla değerlendirme isteyebilirsiniz. Aracın ne zaman ve nerede bulunduğunu bildiğiniz kadarıyla anlatın. Suyun hangi seviyeye ulaştığı kesin bilinmiyorsa tahmini ölçü vermeniz gerekmez. Mevcut fotoğrafları ve raporu paylaşın."
+      },
+      {
+        "type": "p",
+        "text": "Hasarlı, kazalı, pert, hurda, yanık, ağır hasarlı, çekme belgeli ve motor arızalı araçları da durumlarına göre değerlendiriyoruz. [Sel hasarlı araç alımı](/arac-alimi/sel-hasarli-arac-alimi) başvurusunda aracın resmî kayıt bilgisini ayrıca belirtin. Su teması tek başına hangi tescil statüsünde olduğunu açıklamaz."
+      },
+      {
+        "type": "h3",
+        "text": "Pert, ağır hasar, çekme ve hurda ifadeleri"
+      },
+      {
+        "type": "p",
+        "text": "Pert, gündelik dilde ciddi hasarlı araçlar için kullanılan bir ifade olabilir. Resmî dosyada hangi tespitin yapıldığını ayrıca kontrol edin. Aracın görüntüsünden hareketle işlem türü belirlenmez."
+      },
+      {
+        "type": "p",
+        "text": "Ağır hasar, sigorta değerlendirmesindeki bir tespittir. Çekme, aracın trafikten çekilmesine ilişkin kayıt bilgisidir. Hurda kaydı ise ayrı bir statüyü anlatır. Satış ve teslim hazırlığında bunları aynı anlamda kullanmayın."
+      },
+      {
+        "type": "h2",
+        "text": "Değerleme için hangi bilgileri paylaşmalısınız?"
+      },
+      {
+        "type": "p",
+        "text": "Marka, model, yıl ve bilinen kilometreyle başlayın. Ardından suyla temasın ne zaman gerçekleştiğini ve aracın olaydan sonra nereye götürüldüğünü anlatın. Bilgi başka bir kişiden geldiyse bunu belirtin. Kesin olmayan kısmı kesinleşmiş gibi aktarmayın."
+      },
+      {
+        "type": "p",
+        "text": "Olay anına ait fotoğraf veya video varsa elinizde bulunduğunu söyleyin. Bugünkü dış görünüm ve güvenle görüntülenebilen kabin fotoğraflarını ayrıca paylaşın. Eski görüntülerle güncel görüntülerin tarihini karıştırmayın. Ön değerlendirmeyi bu ayrımı bilerek yapalım."
+      },
+      {
+        "type": "p",
+        "text": "Aracın olaydan sonra çalıştırılıp çalıştırılmadığını biliyorsanız söyleyin. Bilmiyorsanız yeni bir deneme yapmanız gerekmez. Servisin yaptığı mevcut incelemeyi ve varsa tespitini aktarın. Bizim teklif görüşmemiz, kapsamlı bir teknik raporun yerine geçmez."
+      },
+      {
+        "type": "p",
+        "text": "Temizlik, söküm veya başka bir müdahale yapılmışsa hangi tarihte olduğunu belirtin. Sökülen aksamın araçla birlikte verilip verilmeyeceğini öğrenin. Son teklifin hangi bütünlüğe dayandığı açık olsun. Teslim kapsamını yalnızca eski fotoğrafa dayanarak varsaymayalım."
+      },
+      {
+        "type": "h3",
+        "text": "Olayın sırasını kısa bir notla anlatın"
+      },
+      {
+        "type": "p",
+        "text": "İlk satıra su temasının bilinen tarihini, ikinciye aracın taşındığı yeri yazabilirsiniz. Ardından mevcut servis incelemesini ve bugünkü konumu ekleyin. Tarihten emin değilseniz yaklaşık olduğunu belirtin. Bu not, aynı bilgiyi farklı görüşmelerde tutarlı aktarmanıza yardımcı olur."
+      },
+      {
+        "type": "p",
+        "text": "Örneğin ilk gün açık otoparkta olan araç sonra servise götürülmüş olabilir. İlk fotoğrafı çeken kişiyle bugünkü durumu bilen kişi farklıysa bunu söyleyin. Ekspertizde hangi bilginin teyit edileceğini birlikte belirleyelim. Sonradan gelen raporu da aynı görüşmeye ekleyin."
+      },
+      {
+        "type": "img",
+        "src": "/images/blog/sel-hasarli-arac-alimi-1.webp",
+        "alt": "Çamur izi olan grafit crossover aracın incelenmesi",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "type": "h2",
+        "text": "Tekliften resmî işlem ve teslime nasıl ilerlenir?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ön değerlendirme isteyin. Fotoğrafları, temel araç bilgisini ve olayın bilinen sırasını gönderin. Mevcut rapor ve kayıt durumunu belirtin.",
+          "Ücretsiz ekspertizi planlayın. Açık konumu, anahtarın kimde olduğunu ve aracı gösterecek kişiyi bildirin. İnceleme için uygun saati görüşelim.",
+          "Son bedelde ve kapsamda anlaşın. Yerinde görülen duruma göre teklif netleşir. Araçla verilecek aksam ve teslim noktası belli olsun.",
+          "Noter hazırlığını tamamlayın. Devre uygunluk ve evrak kontrol edilir. Kapsamdaki satışlarda bedel devirden önce Güvenli Ödeme Sistemi’ne aktarılır.",
+          "Ödeme ve teslimi sonuçlandırın. Noter devri tamamlandığında bedel satıcıya geçer. Farklı kayıt söz konusuysa ilgili işlem ve teslim koşulları ayrıca teyit edilir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sigorta dosyası sürüyorsa hangi işlemlerin tamamlandığını ve mülkiyet durumunu önce öğrenin. Satın alma teklifimiz, sigorta tazminatı hakkında verilmiş bir karar değildir. Kesin noter ve teslim randevusu mevcut dosyayla birlikte planlanmalıdır."
+      },
+      {
+        "type": "h2",
+        "text": "Hangi belgeleri hazırlamalısınız?"
+      },
+      {
+        "type": "p",
+        "text": "Kimlik ve ruhsat veya mevcut tescil belgesini erişilebilir tutun. Varsa olay tutanağı, hasar raporu ve sigorta dosyasındaki mevcut evrakı hazırlayın. Her araçta aynı evrak bulunmayabilir. Elinizde ne olduğunu ilk görüşmede belirtin."
+      },
+      {
+        "type": "p",
+        "text": "Belgeye erişemiyorsanız kimde bulunduğunu ve ne zaman ulaşabileceğinizi söyleyin. Eksik evrakın tamamlanma adımını ilgili noterle önceden teyit edin. Kayıt sahibi dışında biri işlem yapacaksa temsil yetkisi ayrıca kontrol edilmelidir. Aracı gösterebilen kişiyle resmî satış yetkisine sahip kişi farklı olabilir."
+      },
+      {
+        "type": "p",
+        "text": "Rehin, haciz veya başka bir kayıt kısıtını biliyorsanız paylaşın. Ön teklif alınması bunların çözüldüğünü göstermez. İşleme etkisi açıklığa kavuştuktan sonra kesin randevu oluşturun. Resmî hurda kaydı varsa normal araç devri yapılacağını varsaymayın."
+      },
+      {
+        "type": "h2",
+        "text": "Bireysel alıcı, galeri ve firma nasıl karşılaştırılır?"
+      },
+      {
+        "type": "p",
+        "text": "Bireysel alıcıyla görüşürken aracı kimin inceleyeceğini ve taşıma hazırlığını sorun. Galeride aracın su teması bilgisiyle mevcut hâli üzerinden değerlendirildiğini teyit edin. Araç alım firmasında da son bedel, belge kontrolü ve teslim koşullarını açıkça isteyin."
+      },
+      {
+        "type": "p",
+        "text": "Alıcının türü, bütün şartları tek başına belirlemez. Aynı türdeki iki alıcı farklı inceleme ve teslim koşulları sunabilir. Her birine aynı güncel bilgiyi verin. Bilinen su temasını ve sonradan yapılan işlemleri bütün görüşmelerde tutarlı aktarın."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Konu",
+          "Karşılaştırmada sorulacak soru"
+        ],
+        "rows": [
+          [
+            "Bilgi",
+            "Olay sırası ve mevcut rapor paylaşıldı mı?"
+          ],
+          [
+            "İnceleme",
+            "Bedel fotoğrafa mı, yerinde incelemeye mi dayanıyor?"
+          ],
+          [
+            "Kapsam",
+            "Hangi araç hâli ve aksam teslim edilecek?"
+          ],
+          [
+            "Masraf",
+            "Ekspertiz, çekici ve noter gideri kime ait?"
+          ],
+          [
+            "Ödeme",
+            "İşleme uygun ödeme hangi aşamada tamamlanacak?"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Yalnızca tek bir bedeli karşılaştırmak yerine bu cevapları aynı notta tutun. Henüz yerinde görülmemiş araç için ön değerlendirmeyle son teklifi ayrı yazın. Araçta yeni bir değişiklik olduysa bütün görüşmeleri güncelleyin. Son kararınızı aynı koşullar üzerinden değerlendirin."
+      },
+      {
+        "type": "h2",
+        "text": "Konum ve teslim hazırlığı nasıl yapılır?"
+      },
+      {
+        "type": "p",
+        "text": "Aracın il, ilçe ve açık konumunu paylaşın. Servis veya otoparkta bekliyorsa giriş tarifini ve çalışma saatini öğrenin. [Araç alım bölgelerimizi](/hizmet-bolgeleri) inceleyip bulunduğu yer için başvuru yapabilirsiniz. Hizmet uygunluğunu araç ve konum değerlendirmesiyle netleştirelim."
+      },
+      {
+        "type": "p",
+        "text": "Araç sahibinin bulunduğu şehirle aracın konumu farklı olabilir. Anahtarı tutan kişiyi ve incelemeyi gösterebileceği saati belirtin. Kapalı otoparkta yükseklik sınırı veya avluda dar giriş varsa ekleyin. Araç taşındığında yeni konumu bize iletin."
+      },
+      {
+        "type": "h3",
+        "text": "Biz hangi masrafları karşılıyoruz?"
+      },
+      {
+        "type": "p",
+        "text": "Yerinde ekspertiz ücretsizdir. Alımı gerçekleşen araçta gerekli çekici masrafını, noter devriyle tamamlanan satışta noter masrafını biz karşılıyoruz. İşlemleri tamamlanan noter satışlarında aynı gün ödeme sunuyoruz. Bu kapsamı son bedelle birlikte konuşabilirsiniz."
+      },
+      {
+        "type": "p",
+        "text": "Teslim günü anahtarın, mevcut belgelerin ve araçla verilecek aksamın yerini yeniden kontrol edin. Sigorta dosyasında yeni gelişme varsa paylaşın. Randevu ve ödeme hazırlığını güncel duruma göre teyit edelim. Böylece görüşmede konuşulan kapsam teslimde de açık olur."
+      },
+      {
+        "type": "p",
+        "text": "Güncel fotoğrafları, varsa plakayı, marka ve modeli WhatsApp üzerinden gönderin. Telefonla su temasına ilişkin bildiklerinizi, mevcut raporu ve aracın konumunu da paylaşabilirsiniz. Ücretsiz ekspertizle son teklifi ve teslim kapsamını birlikte netleştirelim."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Suyun ulaştığı seviyeyi bilmiyorsam teklif alabilir miyim?",
+        "a": "Bilinmediğini belirterek ön görüşmeye başlayabilirsiniz. Elinizdeki görüntüleri ve mevcut raporu paylaşın. Fotoğraftan kesin ölçü çıkarmaya çalışmanız gerekmez."
+      },
+      {
+        "q": "Araç temizlendiyse bunu söylemeli miyim?",
+        "a": "Evet, olay sonrası yapılan işlemleri belirtin. Temizlik tarihi ve varsa önceki görüntüler değerlendirmede ayrı kaydedilir. Son teklifi bugünkü araç hâli üzerinden konuşalım."
+      },
+      {
+        "q": "Sigorta işlemi devam ederken satış tamamlanır mı?",
+        "a": "Dosyanın ve mülkiyetin durumuna göre işlem uygunluğu önce netleştirilmelidir. Fotoğraflarla ön görüşme başlayabilir. Kesin randevuyu ilgili hazırlık tamamlandığında planlayalım."
+      },
+      {
+        "q": "Araç çalışmıyorsa yerinde inceleme yapılabilir mi?",
+        "a": "Mevcut konumda ücretsiz ekspertiz planlayabiliriz. Konumu ve erişim koşullarını paylaşın. Teklif almak için yeni bir çalıştırma denemesi yapmanız gerekmez."
+      }
+    ],
+    "sample": false
+  },
+  {
     "slug": "van-hurda-arac-alimi",
     "title": "Van Hurda Araç Alımı: Seçenekler, Süreç ve Doğru Alıcı",
     "seoTitle": "Van Hurda Araç Alımı: Seçenekler, Süreç ve Doğru Alıcı",
