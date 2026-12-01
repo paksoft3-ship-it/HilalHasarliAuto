@@ -62,6 +62,218 @@ export const blogMetaKeywords =
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "bursa-kazali-arac-alim-satim",
+    "title": "Bursa Kazalı Araç Alım Satım: Alıcıları Karşılaştırma Rehberi",
+    "seoTitle": "Bursa Kazalı Araç Alım Satım: Alıcıları Karşılaştırma Rehberi",
+    "excerpt": "Bursa kazalı araç alım satım için alıcıları aynı koşullarla karşılaştırın. Ücretsiz ekspertiz, son teklif, noter, ödeme ve çekici kapsamını birlikte inceleyin.",
+    "metaDescription": "Bursa kazalı araç alım satım için alıcıları aynı koşullarla karşılaştırın. Ücretsiz ekspertiz, son teklif, noter, ödeme ve çekici kapsamını birlikte inceleyin.",
+    "metaKeywords": "bursa kazalı araç alım satım, kazalı araç alımı, bursa kazalı araç, kazalı araç alan firmalar, araç teklif karşılaştırma",
+    "category": "Hasarlı Araç",
+    "date": "2026-11-24",
+    "readingMinutes": 5,
+    "image": "/images/blog/bursa-kazali-arac-alim-satim-kapak.webp",
+    "imageAlt": "Kazalı station wagon için alıcı tekliflerinin karşılaştırılması",
+    "body": [
+      {
+        "type": "p",
+        "text": "Bursa kazalı araç alım satım için farklı alıcılardan teklif alırken her birine aynı güncel bilgiyi gönderin. Söylenen bedelin yanında inceleme türünü, masrafları ve teslim koşullarını da sorun. Biz teklifin hangi araç hâline dayandığını yerinde incelemeyle netleştiriyoruz."
+      },
+      {
+        "type": "p",
+        "text": "Bir alıcı fotoğraftan değerlendirme yaparken diğeri aracı serviste görmüş olabilir. Bu iki bedelin dayanağı farklıdır. Karşılaştırmaya başlamadan önce hangi teklifin ön değerlendirme, hangisinin son teklif olduğunu kaydedin. Böylece aynı hazırlık düzeyindeki cevapları birlikte değerlendirebilirsiniz."
+      },
+      {
+        "type": "h2",
+        "text": "Bursa kazalı araç alım satım görüşmesi hangi araçlar için yapılır?"
+      },
+      {
+        "type": "p",
+        "text": "Önden, arkadan veya yandan darbe almış araçlar için değerlendirme isteyebilirsiniz. Kaza sonrasında çalışmayan veya yürümeyen araçların mevcut hâli de incelenebilir. Fotoğrafları genel görünüm ve hasar ayrıntılarıyla birlikte paylaşın. Bilmediğiniz bölümü hasarsız olarak tanımlamayın."
+      },
+      {
+        "type": "p",
+        "text": "Hasarlı, pert, hurda, yanık, ağır hasarlı, çekme belgeli ve motor arızalı araçları da kayıt ve fiziki durumlarına göre değerlendiriyoruz. [Kazalı araç alımı](/arac-alimi/kazali-arac-alimi) başvurusunda elinizdeki rapor ve mevcut tescil bilgisini ayrı belirtin. Kaza görüntüsü resmî kayıt türünü tek başına göstermez."
+      },
+      {
+        "type": "h3",
+        "text": "Pert, ağır hasar, çekme ve hurda nasıl ayrılır?"
+      },
+      {
+        "type": "p",
+        "text": "Pert, günlük dilde ciddi hasarlı araç için de kullanılan bir ifadedir. Resmî dosyada hangi tespitin yapıldığı ayrıca kontrol edilir. Bu sözcük tek başına satış yolunu açıklamaz."
+      },
+      {
+        "type": "p",
+        "text": "Ağır hasar, sigorta değerlendirmesindeki bir tespittir. Çekme, aracın trafikten çekilmesine ilişkin kayıt durumunu anlatır. Hurda kaydı ise ayrı bir statüdür. Alıcıya bunları aynı anlamda söylemek yerine mevcut belgedeki bilgiyi aktarın."
+      },
+      {
+        "type": "h2",
+        "text": "Bireysel alıcı, galeri ve firma nasıl karşılaştırılır?"
+      },
+      {
+        "type": "p",
+        "text": "Bireysel alıcıyla görüşürken incelemeyi kimin yapacağını ve aracı nasıl teslim alacağını sorun. Galeride aracın mevcut kazalı hâliyle değerlendirildiğini teyit edin. Araç alım firmasında da son teklif, kayıt kontrolü ve taşıma hazırlığını açıkça isteyin."
+      },
+      {
+        "type": "p",
+        "text": "Alıcının türü bütün şartları tek başına belirlemez. Aynı kategorideki iki alıcı farklı teslim noktaları veya inceleme yöntemleri önerebilir. Görüşmeyi unvan üzerinden bitirmeyin. Her birinden aynı sorulara açık cevap alın."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Konu",
+          "Her alıcıya yöneltilecek soru"
+        ],
+        "rows": [
+          [
+            "Teklif dayanağı",
+            "Araç yerinde mi görüldü, fotoğraftan mı değerlendirildi?"
+          ],
+          [
+            "Araç bütünlüğü",
+            "Sökülmüş aksam bedelin içinde mi?"
+          ],
+          [
+            "Evrak",
+            "Mevcut kayıt ve satış uygunluğu ele alındı mı?"
+          ],
+          [
+            "Masraflar",
+            "Ekspertiz, çekici ve noter giderini kim karşılıyor?"
+          ],
+          [
+            "Ödeme",
+            "Hangi resmî işlemle, hangi aşamada tamamlanacak?"
+          ],
+          [
+            "Teslim",
+            "Araç mevcut adresten mi alınacak?"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bir görüşmede aracın servisten alınması, diğerinde sizin farklı noktaya götürmeniz konuşulmuş olabilir. Bu durumda yalnızca bedelleri yan yana koymak yeterli olmaz. Teslim şartını aynı hâle getirin veya farkı açıkça not edin. Son bedeli güncel koşullarla teyit edin."
+      },
+      {
+        "type": "img",
+        "src": "/images/blog/bursa-kazali-arac-alim-satim-1.webp",
+        "alt": "Bordo station wagon aracın hasar değerlendirmesi",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "type": "h2",
+        "text": "Teklifler için ortak bilgi dosyanızı nasıl hazırlarsınız?"
+      },
+      {
+        "type": "p",
+        "text": "Marka, model, yıl ve bilinen kilometreyi tek bir notta toplayın. Dört köşeden genel fotoğrafla hasarlı alanların ayrıntılarını ekleyin. Elinizdeki raporun tarihini ve mevcut kaydı yazın. Eksik bilgiyi teyit gerektiren konu olarak belirtin."
+      },
+      {
+        "type": "p",
+        "text": "Serviste bir aksam sökülmüşse nerede bulunduğunu öğrenin. Araçla birlikte teslim edileceklerin kapsamını aynı nota ekleyin. Fotoğraf çekildikten sonra değişiklik olduysa yeni durumu bütün alıcılara iletin. Farklı araç bütünlükleri üzerinden verilen bedelleri eşdeğer kabul etmeyin."
+      },
+      {
+        "type": "h3",
+        "text": "Servisteki araç için örnek bir karşılaştırma"
+      },
+      {
+        "type": "p",
+        "text": "Araç Nilüfer’de serviste beklerken kayıt sahibi Osmangazi’de olabilir. Bir alıcı yalnızca eski fotoğrafı görmüş, diğeri güncel servis durumunu öğrenmiş olabilir. İkisine de aynı yeni görüntüyü ve aksam bilgisini gönderin. Ardından inceleme aşamasını ve son bedeli yeniden sorun."
+      },
+      {
+        "type": "p",
+        "text": "Burada amaç ön görüşmedeki bir rakamı kesin satış bedeli saymamaktır. Yerinde incelemenin yapılıp yapılmadığı ve hangi koşulların konuşulduğu belli olsun. Son karar öncesinde belge, masraf ve teslim sorularının cevabını aynı listede kontrol edin."
+      },
+      {
+        "type": "h2",
+        "text": "Ön değerlendirmeden ödeme ve teslime nasıl ilerlenir?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Teklif için bilgileri paylaşın. Güncel fotoğrafları, temel araç bilgisini, mevcut kaydı ve açık konumu gönderin.",
+          "Ücretsiz ekspertizi planlayın. Biz aracı bulunduğu yerde incelemek üzere randevu görüşüyoruz. Anahtar ve giriş bilgisi hazır olsun.",
+          "Son bedel ve kapsamda anlaşın. İnceleme sonrası araç hâli, birlikte verilecek aksam ve teslim noktası netleşsin.",
+          "Noter hazırlığını tamamlayın. Satışa uygunluk kontrol edilir. Kapsamdaki işlemde bedel devirden önce Güvenli Ödeme Sistemi’ne aktarılır.",
+          "Ödeme ve teslimi sonuçlandırın. Devir tamamlanınca bedel satıcıya geçer. Farklı kayıt durumu varsa belgeye uygun yol ayrıca teyit edilir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Noter satışı yapılamayan bir kayıt için normal devir randevusu oluşturmayın. Önce mevcut belgenin gerektirdiği işlemi netleştirin. Ön teklif alınması, bu kontrolün tamamlandığı anlamına gelmez. Sonraki hazırlığı kayıt durumuna göre birlikte ele alalım."
+      },
+      {
+        "type": "h2",
+        "text": "Hangi belgeler hazır bulunmalı?"
+      },
+      {
+        "type": "p",
+        "text": "Kimlik ve ruhsat veya mevcut tescil belgesini erişilebilir tutun. Varsa hasar raporu ve sigorta dosyasındaki mevcut evrakı belirtin. Çekme veya hurda kaydı bulunuyorsa ayrı söyleyin. Her aracın evrak durumu aynı olmayabilir."
+      },
+      {
+        "type": "p",
+        "text": "Resmî işlemi kayıt sahibi dışında biri takip edecekse temsil yetkisi ayrıca kontrol edilmelidir. Aracı gösterecek kişinin anahtarı tutması satış yetkisini göstermez. Gerekli belgeyi işlem yapılacak noterle önceden teyit edin. Belge kaybı varsa tamamlama hazırlığını da görüşün."
+      },
+      {
+        "type": "p",
+        "text": "Rehin, haciz veya başka kayıt kısıtı biliniyorsa ilk görüşmede bildirin. Alıcıların teklif verirken aynı kayıt bilgisini aldığından emin olun. İşleme etkisi netleşmeden kesin noter ve teslim saati belirlemeyin. Sigorta dosyası sürüyorsa mülkiyet durumunu da öğrenin."
+      },
+      {
+        "type": "h2",
+        "text": "Bursa’da konum ve çekici hazırlığı nasıl netleşir?"
+      },
+      {
+        "type": "p",
+        "text": "Nilüfer, Osmangazi veya Yıldırım’daki aracın açık konumunu, mahalle ve ilçe bilgisiyle birlikte gönderin. Servisteyse işletmenin araç girişini öğrenin. Kapalı otoparkta yükseklik sınırı, avluda dar kapı veya sınırlı giriş saati varsa belirtin."
+      },
+      {
+        "type": "p",
+        "text": "[Bursa araç alım bölgemizi](/hizmet-bolgeleri/bursa) inceleyip konumla başvuru yapabilirsiniz. Randevu uygunluğunu araç ve erişim bilgileriyle birlikte netleştirelim. Siz başka yerdeyken incelemeyi bir servis görevlisi gösterebilir. Resmî işlem hazırlığını kayıt sahibinin durumuna göre ayrıca planlayalım."
+      },
+      {
+        "type": "p",
+        "text": "Ekspertizden sonra araç taşınırsa yeni adresi bütün görüşmelere yansıtın. Teslim noktası değişmiş bir teklifin koşullarını yeniden teyit edin. Anahtar başka kişideyse veya servis saati değiştiyse bildirin. Son karşılaştırma güncel bilgiler üzerinden yapılsın."
+      },
+      {
+        "type": "h2",
+        "text": "Bizim teklifimizde hangi masrafları konuşabilirsiniz?"
+      },
+      {
+        "type": "p",
+        "text": "Yerinde ekspertiz ücretsizdir. Alımı gerçekleşen araç için gerekli çekici masrafını, noter devriyle tamamlanan satışta noter masrafını biz karşılıyoruz. İşlemleri tamamlanan noter satışlarında aynı gün ödeme sunuyoruz. Bu koşulları son bedelle birlikte değerlendirebilirsiniz."
+      },
+      {
+        "type": "p",
+        "text": "Mevcut araç borçları ve kayıt kısıtları ayrı konulardır. Noter masrafını karşılamamız bütün yükümlülükleri üstlendiğimiz anlamına gelmez. Son karar öncesinde bedel, aksam kapsamı, masraflar ve teslim adresini kaydedin. Teyit bekleyen bir konu varsa kimin takip edeceği belli olsun."
+      },
+      {
+        "type": "p",
+        "text": "Güncel fotoğrafları, varsa plakayı, marka ve modeli WhatsApp üzerinden gönderin. Telefonla Bursa’daki konumu ve mevcut kaydı da anlatabilirsiniz. Ücretsiz ekspertizle aracınızı inceleyip karşılaştırabileceğiniz son teklifin kapsamını birlikte netleştirelim."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "En yüksek görünen ön teklif yeterli bir ölçüt mü?",
+        "a": "Tek başına yeterli değildir. İnceleme aşaması, teslim koşulları ve masraflar da bilinmelidir. Aynı güncel bilgilerle verilen son teklifleri karşılaştırın."
+      },
+      {
+        "q": "Araç çalışmıyorsa yerinde inceleme yapılır mı?",
+        "a": "Mevcut konumda ücretsiz ekspertiz planlayabiliriz. Açık konumu ve erişim bilgisini paylaşın. Ön teklif için çalıştırma denemesi yapmanız gerekmez."
+      },
+      {
+        "q": "Sökülen aksam başka yerdeyse ne söylemeliyim?",
+        "a": "Nerede bulunduğunu ve teslimde araçla verilip verilmeyeceğini belirtin. Bütün alıcılara aynı kapsamı aktarın. Son bedeli bu bilgiyle teyit edin."
+      },
+      {
+        "q": "Bir yakınım aracı gösterebilir mi?",
+        "a": "İncelemeyi araca erişebilen kişi gösterebilir. Resmî işlemi kimin yapacağı ayrıca netleşmelidir. Temsil gerekiyorsa noterle önceden teyit edin."
+      }
+    ],
+    "sample": false
+  },
+  {
     "slug": "sel-hasarli-arac-alimi",
     "title": "Sel Hasarlı Araç Alımı Rehberi: Değerleme, Belgeler ve Satış",
     "seoTitle": "Sel Hasarlı Araç Alımı Rehberi: Değerleme, Belgeler ve Satış",
