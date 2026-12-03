@@ -62,6 +62,230 @@ export const blogMetaKeywords =
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "kayseri-hurda-arac-alimi",
+    "title": "Kayseri Hurda Araç Alımı: Değerleme, Belgeler ve Satış",
+    "seoTitle": "Kayseri Hurda Araç Alımı: Değerleme, Belgeler ve Satış",
+    "excerpt": "Kayseri hurda araç alımı için mevcut kayıt, değerleme ve alıcı seçeneklerini inceleyin. Ücretsiz ekspertiz, belge, ödeme ve teslim hazırlığını netleştirin.",
+    "metaDescription": "Kayseri hurda araç alımı için mevcut kayıt, değerleme ve alıcı seçeneklerini inceleyin. Ücretsiz ekspertiz, belge, ödeme ve teslim hazırlığını netleştirin.",
+    "metaKeywords": "kayseri hurda araç alımı, hurda araç alımı, hurda araç satışı, hasarlı araç alımı, ücretsiz ekspertiz",
+    "category": "Hurda ve Çekme Belgeli",
+    "date": "2026-11-26",
+    "readingMinutes": 6,
+    "image": "/images/blog/kayseri-hurda-arac-alimi-kapak.webp",
+    "imageAlt": "Kayseri hurda araç alımı için avluda bekleyen bordo station wagon",
+    "body": [
+      {
+        "type": "p",
+        "text": "Kayseri hurda araç alımı için teklif ararken aracın fiziki durumunu, resmî kaydını ve teslim koşullarını birlikte ele alın. Biz fotoğraflarla ön değerlendirme yapıyor, ücretsiz ekspertizle son bedeli yerinde netleştiriyoruz. Günlük dilde kullanılan hurda ifadesini mevcut belgeyle ayrıca karşılaştırıyoruz."
+      },
+      {
+        "type": "p",
+        "text": "Araç uzun süredir kullanılmıyor veya bir serviste bekliyor olabilir. İlk görüşmede bildiğiniz bilgileri paylaşmanız yeterlidir. Alıcıları karşılaştırırken teklifin hangi incelemeye dayandığını ve masrafları kimin karşılayacağını sorun. Son kararı bütün koşullar belli olduğunda değerlendirin."
+      },
+      {
+        "type": "h2",
+        "text": "Kayseri hurda araç alımı hangi araçlar için görüşülür?"
+      },
+      {
+        "type": "p",
+        "text": "Çalışmayan, ciddi hasarlı veya ekonomik ömrünü doldurduğu düşünülen araçlar için değerlendirme isteyebilirsiniz. Bu tanımlar fiziki duruma ilişkindir. Resmî hurda kaydının bulunup bulunmadığı ayrı kontrol edilir. Yaş veya dış görünüm tek başına kayıt türünü göstermez."
+      },
+      {
+        "type": "p",
+        "text": "Hasarlı, kazalı, pert, yanık, ağır hasarlı, çekme belgeli ve motor arızalı araçları da durumlarına göre değerlendiriyoruz. [Hurda araç alımı](/arac-alimi/hurda-arac-alimi) başvurusunda mevcut belgenin türünü ve bildiğiniz hasarı ayrı belirtin. Emin olmadığınız bilgiyi tahmin ederek kesinleştirmeyin."
+      },
+      {
+        "type": "h3",
+        "text": "Pert, ağır hasar, çekme ve hurda neyi anlatır?"
+      },
+      {
+        "type": "p",
+        "text": "Pert, günlük dilde ciddi hasarlı araç için de kullanılabilir. Resmî dosyada hangi tespitin yapıldığı ayrıca kontrol edilmelidir. Bu ifade tek başına satış veya teslim yolunu açıklamaz."
+      },
+      {
+        "type": "p",
+        "text": "Ağır hasar, sigorta değerlendirmesindeki bir tespittir. Çekme, aracın trafikten çekilmesine ilişkin kayıt durumunu anlatır. Hurda kaydı ise ayrı bir statüdür. Alıcıya hepsini aynı anlamda söylemek yerine mevcut belgedeki bilgiyi aktarın."
+      },
+      {
+        "type": "p",
+        "text": "Bu ayrım teklifin yanı sıra resmî hazırlık için de önemlidir. Bir fotoğrafa bakarak bütün işlemlerin normal araç devriyle biteceğini varsaymayın. Kayıt durumu netleşmeden kesin randevu oluşturmayın. Eksik bilgi varsa hangi konunun teyit edileceğini not edin."
+      },
+      {
+        "type": "h2",
+        "text": "Değerleme hangi bilgilere dayanır?"
+      },
+      {
+        "type": "p",
+        "text": "Marka, model, yıl ve bilinen kilometre temel bilgileri oluşturur. Gösterge okunamıyorsa son bildiğiniz değerin yaklaşık olduğunu yazın. Aracın ne zamandır beklediğini bildiğiniz kadarıyla belirtin. Başkasından gelen eski bilgiyi güncelmiş gibi aktarmayın."
+      },
+      {
+        "type": "p",
+        "text": "Gövde ve kabinin mevcut görünümünü genel fotoğraflarla gösterin. Hasarlı veya eksik görünen alanların ayrıntılarını ekleyin. Kapı veya kaput açılamıyorsa bunu söyleyin. Görüntü almak için zorlamanız gerekmez."
+      },
+      {
+        "type": "p",
+        "text": "Motorun çalışması, aracın kendi gücüyle yürümesi ve tekerleklerin dönmesi farklı bilgilerdir. Uzun zamandır denenmediyse belirtin. Ön teklif almak için yeni bir çalıştırma denemesi yapmanız gerekmez. Yerinde incelemeyi mevcut durum üzerinden planlayalım."
+      },
+      {
+        "type": "p",
+        "text": "Sökülmüş aksamın nerede tutulduğunu öğrenin. Eski fotoğraftaki bir bölüm bugün araç üzerinde bulunmayabilir. Teslimde araçla verileceklerin kapsamı belli olsun. Son bedeli aynı bütünlük üzerinden teyit edin."
+      },
+      {
+        "type": "h3",
+        "text": "Fotoğraftan teklif ile son teklif nasıl ayrılır?"
+      },
+      {
+        "type": "p",
+        "text": "Ön değerlendirme gönderdiğiniz mevcut bilgiye dayanır. Yerinde incelemede araç başında görülen durum ele alınır. Fotoğrafın tarihini ve sonradan değişen ayrıntıları bu nedenle belirtin. Görüşme notunuzda teklifin hangi aşamada verildiği belli olsun."
+      },
+      {
+        "type": "p",
+        "text": "Bir alıcı eski fotoğraftan, diğeri güncel incelemeden bedel söylediyse doğrudan eşdeğer kabul etmeyin. Güncel bilgiyi bütün görüşmelere yansıtın. Teslim kapsamını da aynı hâle getirin. Son karar öncesinde bedeli ve koşulları birlikte değerlendirin."
+      },
+      {
+        "type": "img",
+        "src": "/images/blog/kayseri-hurda-arac-alimi-1.webp",
+        "alt": "Teslim alınmak üzere güvene alınmış krem sedan",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "type": "h2",
+        "text": "Bireysel alıcı, galeri ve firma nasıl karşılaştırılır?"
+      },
+      {
+        "type": "p",
+        "text": "Bireysel alıcıyla görüşürken aracı kimin inceleyeceğini ve nasıl teslim alacağını sorun. Galeride aracın mevcut hâli ve kayıt bilgisiyle değerlendirildiğini teyit edin. Araç alım firmasında da son teklif, evrak kontrolü ve taşıma kapsamını açıkça isteyin."
+      },
+      {
+        "type": "p",
+        "text": "Alıcının türü bütün şartları tek başına belirlemez. Aynı kategorideki iki alıcı farklı teslim noktaları veya inceleme yöntemleri önerebilir. Her birine aynı güncel bilgiyi gönderin. Karşılaştırmayı yalnızca söylenen bedelle bitirmeyin."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Konu",
+          "Alıcıya yöneltilecek soru"
+        ],
+        "rows": [
+          [
+            "İnceleme",
+            "Bedel fotoğraftan mı, yerinde kontrolden sonra mı verildi?"
+          ],
+          [
+            "Kayıt",
+            "Mevcut belgeye uygun işlem yolu netleşti mi?"
+          ],
+          [
+            "Bütünlük",
+            "Hangi aksam araçla birlikte verilecek?"
+          ],
+          [
+            "Masraflar",
+            "Ekspertiz, noter ve çekici gideri kime ait?"
+          ],
+          [
+            "Teslim",
+            "Araç kime, nerede ve hangi evrakla verilecek?"
+          ],
+          [
+            "Ödeme",
+            "İlgili işlemde hangi aşamada tamamlanacak?"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hurdaya ayırma gerekiyorsa yetkili teslim ve kayıt kapatma belgesi sürecini ayrıca teyit edin. Bir firmanın araç için teklif vermesi, yetkili ÖTA tesisi olduğunu göstermez. Ön değerlendirmemiz resmî teslim belgesinin yerine geçmez. Teslimin hangi yetki ve evrakla yapılacağı açık olsun."
+      },
+      {
+        "type": "h2",
+        "text": "Ön tekliften resmî işlem ve teslime nasıl ilerlenir?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ön değerlendirme isteyin. Fotoğrafları, temel araç bilgisini, mevcut kaydı ve açık konumu gönderin.",
+          "Ücretsiz ekspertizi planlayın. Aracı gösterecek kişi, anahtar ve giriş saati belli olsun.",
+          "Son bedel ve kapsamda anlaşın. Yerinde görülen araç hâli üzerinden teklif netleşir. Aksam ve teslim noktası konuşulur.",
+          "Belgeye uygun resmî işlemi hazırlayın. Devre uygun araçta noter satışı planlanır. Kapsamdaki işlemde bedel devir öncesi Güvenli Ödeme Sistemi’ne aktarılır.",
+          "Ödeme ve teslimi sonuçlandırın. Noter devriyle bedel satıcıya geçer. Resmî hurda kaydı veya hurdaya ayırma yolunda ilgili şartlar ayrıca teyit edilir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Normal araç devriyle kayıt kapatma aynı işlem değildir. Mevcut belgeye uygun yol baştan belirlenmelidir. Kayıt kısıtı veya eksik evrak varsa önce o konu netleşir. İşlemleri tamamlanan noter satışlarında aynı gün ödeme sunuyoruz."
+      },
+      {
+        "type": "h2",
+        "text": "Hangi belgeler hazır olmalı?"
+      },
+      {
+        "type": "p",
+        "text": "Kimlik ve ruhsat veya mevcut tescil belgesiyle başlayın. Varsa çekme belgesi, hurda kaydına ilişkin evrak ve önceki raporu belirtin. Belge kaybı varsa ilk görüşmede söyleyin. Tamamlama adımını ilgili işlem yapılacak yerle önceden görüşün."
+      },
+      {
+        "type": "p",
+        "text": "Kayıt sahibi dışında biri resmî işlemi takip edecekse temsil yetkisi kontrol edilmelidir. Anahtarı tutan kişiyle satış yetkisine sahip kişi farklı olabilir. Gerekli belgeyi noterle teyit edin. Aracı kimin göstereceğini ayrıca belirtin."
+      },
+      {
+        "type": "p",
+        "text": "Bilinen rehin, haciz veya başka kayıt kısıtını baştan paylaşın. Ön teklif alınması bu konunun çözüldüğünü göstermez. İşleme etkisi netleşmeden kesin randevu oluşturmayın. Noter masrafıyla mevcut araç borçlarının farklı konular olduğunu da görüşmede ayırın."
+      },
+      {
+        "type": "h2",
+        "text": "Kayseri’de konum ve teslim nasıl planlanır?"
+      },
+      {
+        "type": "p",
+        "text": "Kocasinan veya Melikgazi’deki aracın ilçe, mahalle ve açık konumunu gönderin. Servis ya da avludaysa hangi girişin kullanılacağını öğrenin. Anahtarın kimde ve hangi saatte erişilebilir olduğu belli olsun. İşletme adı tek başına taşıma hazırlığı için yeterli olmayabilir."
+      },
+      {
+        "type": "p",
+        "text": "Örneğin siz Melikgazi’deyken araç Kocasinan’daki bir iş yerinde bekleyebilir. Ön incelemeyi araç başındaki kişinin uygun saatine göre planlayalım. Belge hazırlığını kayıt sahibinin durumuna göre ayrıca ele alalım. Kapalı otoparkta yükseklik sınırı veya avluda dar kapı varsa paylaşın."
+      },
+      {
+        "type": "p",
+        "text": "[Kayseri araç alım bölgemizi](/hizmet-bolgeleri/kayseri) inceleyip konumla başvuru yapabilirsiniz. Hizmet ve randevu uygunluğu araç ve erişim değerlendirmesiyle netleşir. Adres veya anahtarı tutan kişi değişirse bildirin. Son teslim planı güncel koşullara dayansın."
+      },
+      {
+        "type": "h2",
+        "text": "Biz hangi masrafları karşılıyoruz?"
+      },
+      {
+        "type": "p",
+        "text": "Yerinde ekspertiz ücretsizdir. Alımı gerçekleşen araç için gerekli çekici masrafını, noter devriyle tamamlanan satışta noter masrafını biz karşılıyoruz. Resmî hurda yolundaki belge, teslim ve ödeme koşulları ayrıca görüşülür. Bu kapsamı son bedelle birlikte teyit edebilirsiniz."
+      },
+      {
+        "type": "p",
+        "text": "Teslim öncesi aracın aynı yerde bulunduğunu ve kararlaştırılan aksamın hazır olduğunu öğrenin. Belge hazırlığında yeni bir gelişme varsa paylaşın. Giriş saatini ve anahtar bilgisini yeniden kontrol edin. Randevuyu bütün hazırlıklar netleştiğinde tamamlayalım."
+      },
+      {
+        "type": "p",
+        "text": "Güncel fotoğrafları, varsa plakayı, marka ve modeli WhatsApp’tan gönderin. Telefonla Kayseri’deki konumu ve mevcut belge bilgisini de paylaşabilirsiniz. Ücretsiz ekspertizle değerleme, resmî işlem ve teslim hazırlığını birlikte netleştirelim."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Araç eskiyse hurda kaydı var kabul edilir mi?",
+        "a": "Hayır, yaş ve görünüm kayıt türünü göstermez. Mevcut belge ve tescil bilgisi kontrol edilmelidir. İşlem yolunu bu bilgiyle netleştirelim."
+      },
+      {
+        "q": "Birden fazla alıcıdan teklif alabilir miyim?",
+        "a": "Aynı güncel bilgilerle teklifleri karşılaştırabilirsiniz. İnceleme aşamasını, masrafları ve teslim şartlarını da kaydedin. Ön değerlendirmeyle son bedeli ayrı tutun."
+      },
+      {
+        "q": "Çalışmayan araç için ücretsiz ekspertiz olur mu?",
+        "a": "Mevcut konumda inceleme planlayabiliriz. Fotoğraf ve erişim bilgisini paylaşın. Teklif için çalıştırma denemesi yapmanız gerekmez."
+      },
+      {
+        "q": "Hurdaya ayırma gerekiyorsa neyi sormalıyım?",
+        "a": "Teslimin kime, hangi yetkiyle ve hangi belge karşılığında yapılacağını sorun. Normal araç devri yapılacağını varsaymayın. Ödeme şartlarını da ilgili işleme göre teyit edin."
+      }
+    ],
+    "sample": false
+  },
+  {
     "slug": "cekme-belgeli-arac-alan-yerler",
     "title": "Çekme Belgeli Araç Alan Yerler: Süreç ve Alıcı Seçimi",
     "seoTitle": "Çekme Belgeli Araç Alan Yerler: Süreç ve Alıcı Seçimi",
